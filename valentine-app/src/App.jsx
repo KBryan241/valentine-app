@@ -8,13 +8,26 @@ import image5 from './assets/images/image5.jpeg'
 import image6 from './assets/images/image6.jpeg'
 
 function App() {
-  // Message WhatsApp depuis .env
-  const WHATSAPP_MESSAGE = import.meta.env.VITE_WHATSAPP_MESSAGE
+  // Message WhatsApp (hardcodé pour production)
+  const WHATSAPP_MESSAGE = `Hey babe ,
 
-  // Configuration EmailJS depuis .env
-  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
-  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
-  const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+(je te salue parce que azy c'est un message automatique qui va etre envoyer je sais pas si je t'aurais dis bonjour ou pas)
+
+En cette Saint-Valentin, oui je sais pas très original comme debut , tu sais quoi ignore le debut et fait comme si le message commence.........dans 3...2.....1... Maintenant
+Mon cœur déborde de tellement d'émotion au quotidien que les mots me semblent trop petits pour ce que je ressens pour toi. Je profite de la saint valentin pour en dire plein mais j'ai envie de te dire ce genre de chose au quotidien en vérité.Tu es plus qu'une personne dans ma vie ,tu es la chaleur qui me rassure(oui oui meme si je me ontre pas toujours), la joie qui me surprend même dans les jours ordinaires,je decouvre des nouvelles facette de moi avec toi ,tant sur le plan amour que sur le plan possessif ,maniaque gaga de sa meuf (quoique c'est toujours de l'amour non🤣🤣).
+
+Depuis que tu es là, tout a une saveur différente. Mes pensées te cherchent sans effort, mon sourire te reconnaît avant même que je m'en rende compte(oui oui c'est dingue han). Tu es devenue cette présence qui me manque même quand tu viens juste de partir(et imagine maintenant), cette évidence qui fait battre mon cœur un peu plus fort, un peu plus vite.
+
+J'aime ta façon d'être, ta lumière, ta sensibilité, ta force, tes détails(flemmarde mais perfectionniste c'est un mélange assez spécial han🤣🤣) que peu de gens voient mais que moi je chéris profondément. Avec toi, aimer n'est pas un effort ,même si des fois ça m'arrive de me poser des question je te mens pas mais c'est un élan naturel, doux et puissant à la fois(un peu trop meme).
+
+Je te choisis aujourd'hui, et je te choisirais encore, dans le calme comme dans le chaos, dans les rires comme dans les silences. Merci d'exister, merci d'être toi, merci d'être à moi d'une manière si belle et si vraie. Oui je suis têtu, borné tout ce que tu veux mais c'est parce que je t'aime ça , y a que l'amour qui rend aussi bete askip.
+
+Bonne Saint-Valentin, mon cœur. Je t'aime plus que mes mots ne savent le dire. 💖`
+
+  // Configuration EmailJS (hardcodée pour production)
+  const EMAILJS_SERVICE_ID = "service_qejdhd5"
+  const EMAILJS_TEMPLATE_ID = "template_pu5xlhf"
+  const EMAILJS_PUBLIC_KEY = "GRhQ-6KgjXlMPwpTK"
 
   const [userEmail, setUserEmail] = useState('') // Email entré par l'utilisateur
   const [userWhatsapp, setUserWhatsapp] = useState('') // Numéro WhatsApp entré par l'utilisateur
